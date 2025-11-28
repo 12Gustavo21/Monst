@@ -1,0 +1,6 @@
+.visible {
+  background-color: #fff;
+  box-shadow: 0 8px 20px 0 rgba(0, 0, 0, 0.05);
+  padding: 0;
+  transition: all 0.3s ease-in-out;
+}
