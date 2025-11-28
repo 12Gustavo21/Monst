@@ -1,32 +1,36 @@
-# Monst
+This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
 
-> Status : Unfinished project 🕰️ / Open PR
+## Getting Started
 
-## Tamplate clone
+First, run the development server:
 
-> Look the design: https://wp.alithemes.com/html/monst/index-5.html
+```bash
+npm run dev
+# or
+yarn dev
+# or
+pnpm dev
+# or
+bun dev
+```
 
-<img width ='800px' src ='./static/home-print.png' />
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-_Technologies_
+You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
 
-- SvelteKit <img width ='15px' src="https://svelte.dev/favicon.png" />
-- TailwindCSS <img width ='15px' src="https://tailwindcss.com/favicons/apple-touch-icon.png?v=3" />
-- DaisyUI <img width ='15px' src="https://daisyui.com/images/daisyui-logo/favicon-192.png" />
-- TypeScript <img width ='15px' src="https://www.typescriptlang.org/icons/icon-192x192.png?v=8944a05a8b601855de116c8a56d3b3ae" />
-+ JavaScript <img width ='15px' src ='https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Unofficial_JavaScript_logo_2.svg/1200px-Unofficial_JavaScript_logo_2.svg.png' />
-+ HTML <img width ='15px' src ='https://cdn-icons-png.flaticon.com/512/4943/4943029.png' />
-+ CSS <img width ='15px' src ='https://cdn-icons-png.flaticon.com/512/732/732190.png' />
+This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
-### How to use
+## Learn More
 
-- git clone https://github.com/12Gustavo21/Monst.git or download the zip
-- npm install or yarn install
-- code . (if you use VSCode)
-- npm run dev or yarn dev
+To learn more about Next.js, take a look at the following resources:
 
-## 💻 Online Page: None Yet
+- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
+- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
 
-## 🌐 Contact me:
+You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/gualmda) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/gustavo-almeida-421044246)
+## Deploy on Vercel
+
+The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+
+Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.

@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+body {
+  overflow-x: hidden;
+}
+
+.jump {
+  animation: jump 2s infinite linear;
+}
+
+.typewrite {
+  border-right: 0.01em solid #408eed;
+  animation: blink-caret 0.75s step-end infinite;
+}
+
+.semicircle::before {
+		position: absolute;
+		content: '';
+		left: 50%;
+		z-index: 10;
+		width: 155rem;
+		height: 47rem;
+		border-radius: 50%;
+		background: inherit;
+		transform: translateX(-50%) translateY(33%);
+		bottom: 0;
+		z-index: 0;
+	}
+
+
+@keyframes jump {
+  0% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+
+  100% {
+    transform: translateY(0);
+  }
+}
+
+@keyframes blink-caret {
+
+  from,
+  to {
+    border-color: transparent;
+  }
+
+  50% {
+    border-color: #408eed;
+  }
+}
